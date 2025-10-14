@@ -1,0 +1,32 @@
+2025-10-14T14:06:12.847+02:00  INFO 54752 --- [ee_demo_4] [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2025-10-14T14:06:12.860+02:00  INFO 54752 --- [ee_demo_4] [main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2025-10-14T14:06:12.969+02:00  INFO 54752 --- [ee_demo_4] [main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2025-10-14T14:06:12.979+02:00  INFO 54752 --- [ee_demo_4] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2025-10-14T14:06:13.020+02:00  INFO 54752 --- [ee_demo_4] [main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@ba4f370
+2025-10-14T14:06:13.020+02:00  INFO 54752 --- [ee_demo_4] [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2025-10-14T14:06:13.055+02:00  INFO 54752 --- [ee_demo_4] [main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 15.14
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2025-10-14T14:06:13.341+02:00  INFO 54752 --- [ee_demo_4] [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2025-10-14T14:06:13.388+02:00  INFO 54752 --- [ee_demo_4] [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2025-10-14T14:06:13.491+02:00  WARN 54752 --- [ee_demo_4] [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2025-10-14T14:06:13.613+02:00  INFO 54752 --- [ee_demo_4] [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2025-10-14T14:06:13.616+02:00  INFO 54752 --- [ee_demo_4] [main] o.amanda.ee_demo_4.EeDemo4Application    : Started EeDemo4Application in 1.435 seconds (process running for 1.693)
+2025-10-14T14:06:32.550+02:00  INFO 54752 --- [ee_demo_4] [http-nio-8080-exec-2] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2025-10-14T14:06:32.552+02:00  INFO 54752 --- [ee_demo_4] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2025-10-14T14:06:32.556+02:00  INFO 54752 --- [ee_demo_4] [http-nio-8080-exec-2] o.s.web.servlet.DispatcherServlet        : Completed initialization in 4 ms
+2025-10-14T14:06:32.755+02:00  WARN 54752 --- [ee_demo_4] [http-nio-8080-exec-2] o.a.e.advice.DomainExceptionAdvice       : Product not found The product you are searching for could not be found
+hej
+2025-10-14T14:07:05.796+02:00  WARN 54752 --- [ee_demo_4] [http-nio-8080-exec-3] o.a.e.advice.DomainExceptionAdvice       : Product not found The product you are searching for could not be found
+
+2025-10-14T14:07:25.495+02:00  WARN 54752 --- [ee_demo_4] [http-nio-8080-exec-4] o.a.e.advice.ValidationExceptionAdvice   : Validation error occurred [ValidationFieldError[field=name, message=Must be 2-255 chars]] 
+2025-10-14T14:19:44.207+02:00  INFO 54752 --- [ee_demo_4] [SpringApplicationShutdownHook] o.s.b.w.e.tomcat.GracefulShutdown        : Commencing graceful shutdown. Waiting for active requests to complete
+2025-10-14T14:19:44.233+02:00  INFO 54752 --- [ee_demo_4] [tomcat-shutdown] o.s.b.w.e.tomcat.GracefulShutdown        : Graceful shutdown complete
+2025-10-14T14:19:44.255+02:00  INFO 54752 --- [ee_demo_4] [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2025-10-14T14:19:44.283+02:00  INFO 54752 --- [ee_demo_4] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2025-10-14T14:19:44.289+02:00  INFO 54752 --- [ee_demo_4] [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
