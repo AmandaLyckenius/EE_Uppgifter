@@ -1,5 +1,6 @@
 package org.amanda.ee_demo_3;
 
+import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 import org.springframework.web.reactive.function.client.WebClient;
 import reactor.core.publisher.Mono;
@@ -9,6 +10,7 @@ public class DefaultDuckService implements DuckService {
 
     private final WebClient webClient;
 
+    @Autowired
     public DefaultDuckService(WebClient webClient) {
         this.webClient = webClient;
     }
